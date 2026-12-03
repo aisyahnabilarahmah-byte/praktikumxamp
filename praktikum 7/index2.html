@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Penilaian Mahasiswa</title>
+</head>
+<body>
+
+    <h2>Form Penilaian Mahasiswa</h2>
+
+    <form id="formpenilaian">
+        <label for="nama">Nama Mahasiswa</label>
+        <br>
+        <input type="text" id="nama" placeholder="Masukkan nama mahasiswa">
+        <br><br>
+
+        <label for="nilai">Nilai Mahasiswa</label>
+        <br>
+        <input type="number" id="nilai" placeholder="Masukkan nilai (0-100)" min="0" max="100">
+        <br><br>
+
+        <button type="button" id="proses">Proses Nilai</button>
+    </form>
+
+    <h3>Hasil Penilaian</h3>
+    <p id="hasil"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
